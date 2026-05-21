@@ -1,1 +1,3 @@
-# miniprojeto-aprendendo-ingles-com-animais
+# aprendendo_ingles
+
+A new Flutter project.
